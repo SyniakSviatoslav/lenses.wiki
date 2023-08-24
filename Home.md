@@ -1,4 +1,9 @@
-%% this flowchart is built using https://mermaid.js.org/syntax/flowchart.html
+Here is a simple flow chart:
 
-flowchart TB
-    A[Start] --> B{{health check}}
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
