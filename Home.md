@@ -31,3 +31,25 @@ invalid[size < 400]-->edit;
 invalid[size < 400]-->save;
 invalid[size < 400]-->delete;
 ```
+
+- save
+```mermaid 
+graph TD;
+    save-->estimate;
+estimate-->saved;
+```
+
+- activate
+```mermaid 
+graph TD;
+    estimate-->valid[size > 400];
+valid[size > 400]-->confirmation;
+confirmation-->yes
+confirmation-->no
+yes-->save
+save-->saved
+saved-->activate
+activate-->send[send to ssps]
+send[send to ssps]-->redirect
+no-->edit
+```
