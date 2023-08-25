@@ -49,11 +49,9 @@ invalid[size < 400]-->edit;
 confirmation-->yes
 confirmation-->no
 yes-->save
-save-->saved
-saved-->activate
+save-->activate
 activate-->send[send to ssps]
 send[send to ssps]-->redirect
-no-->edit
 ```
 
 - delete
@@ -62,7 +60,6 @@ graph TD;
 confirmation-->yes
 confirmation-->no
 yes-->delete
-no-->edit
 ```
 
 - for activated segments
