@@ -35,8 +35,7 @@ invalid[size < 400]-->delete;
 - save
 ```mermaid 
 graph TD;
-    save-->estimate;
-estimate-->saved;
+estimate-->save;
 ```
 
 - activate
@@ -59,7 +58,6 @@ no-->edit
 - delete
 ```mermaid 
 graph TD;
-delete-->confirmation
 confirmation-->yes
 confirmation-->no
 yes-->delete
