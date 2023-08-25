@@ -43,7 +43,9 @@ estimate-->saved;
 ```mermaid 
 graph TD;
     estimate-->valid[size > 400];
+ estimate-->invalid[size < 400];
 valid[size > 400]-->confirmation;
+invalid[size < 400]-->edit;
 confirmation-->yes
 confirmation-->no
 yes-->save
