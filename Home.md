@@ -11,10 +11,12 @@ This wiki provides documentation and information about our project. Whether you'
 - [Contributing](Contributing)
 - [API Documentation](API-Documentation)
 
-```mermaid
+```mermaid 
 graph TD;
-    Aab-->Bвава;
-    Aab-->C;
-    Bвава-->D;
-    C-->D;
+    Targeting page-->Create;
+Create-->api/v2/segment POST;
+api/v2/segment POST-->targeting segment is created with type 'core' and status 'created';
+targeting segment is created with type 'core' and status 'created';-->user is redirected to segment edit page;
+user is redirected to segment edit page;-->api/v2/segment/estimate is called to estimate segment's size
+api/v2/segment/estimate is called to estimate segment's size;-->segment can be edited
 ```
