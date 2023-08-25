@@ -102,3 +102,23 @@ confirmation-->no
 yes-->delete
 ```
 
+- Lookalike
+```mermaid 
+graph TD;
+hascategory[at least 1 category]-->toggle
+toggle-->estimate
+estimate-->change[slider change]
+
+change[slider change]-->save
+change[slider change]-->edit
+change[slider change]-->delete
+change[slider change]-->valid[size > 400]
+
+valid[size > 400]-->activate
+edit-->zero[size set to 0]
+zero[size set to 0]-->estimate
+zero[size set to 0]-->edit
+zero[size set to 0]-->save
+zero[size set to 0]-->delete
+```
+
