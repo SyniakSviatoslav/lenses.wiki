@@ -31,7 +31,7 @@ invalid[size < 400]-->edit;
 invalid[size < 400]-->save;
 invalid[size < 400]-->delete;
 ```
-
+- for created & saved segments
 - save
 ```mermaid 
 graph TD;
@@ -63,3 +63,44 @@ confirmation-->no
 yes-->delete
 no-->edit
 ```
+
+- for activated segments
+
+```mermaid 
+graph TD;
+activated-->getI[get segment]
+getI[get segment]-->getS[get ssps]
+getS[get ssps]-->edit
+getS[get ssps]-->delete
+getS[get ssps]-->archive
+```
+
+-edit
+```mermaid 
+graph TD;
+confirmation-->yes
+confirmation-->no
+yes-->redirect
+redirect-->estimate
+estimate-->edit
+estimate-->delete
+estimate-->cancel
+```
+
+-archive
+```mermaid 
+graph TD;
+confirmation-->yes
+confirmation-->no
+yes-->archive
+archive-->redirect
+```
+
+-delete
+```mermaid 
+graph TD;
+confirmation-->yes
+confirmation-->no
+yes-->delete
+```
+
