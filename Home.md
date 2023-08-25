@@ -22,5 +22,12 @@ created-->estimate;
 graph TD;
     estimate-->valid[size > 400];
 estimate-->invalid[size < 400];
-estimate-->edit;
+valid[size > 400]-->edit;
+valid[size > 400]-->save;
+valid[size > 400]-->delete;
+valid[size > 400]-->activate;
+
+invalid[size < 400]-->edit;
+invalid[size < 400]-->save;
+invalid[size < 400]-->delete;
 ```
