@@ -106,7 +106,8 @@ yes-->delete
 ```mermaid 
 graph TD;
 hascategory[at least 1 category]-->toggle
-toggle-->estimate
+toggle-->zero[size set to 0]
+zero[size set to 0]-->estimate
 estimate-->change[slider change]
 
 change[slider change]-->save
@@ -120,5 +121,6 @@ zero[size set to 0]-->estimate
 zero[size set to 0]-->edit
 zero[size set to 0]-->save
 zero[size set to 0]-->delete
+zero[size set to 0]-->toggle
 ```
 
