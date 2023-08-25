@@ -20,7 +20,7 @@ created-->estimate;
 - edit
 ```mermaid 
 graph TD;
-    estimate-->size > 0;
+    estimate-->valid[size > 400];
 estimate-->edit;
 estimate-->edit;
 ```
