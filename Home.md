@@ -13,8 +13,8 @@ This wiki provides documentation and information about our project. Whether you'
 
 ```mermaid
 graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
+    Aab-->Bвава;
+    Aab-->C;
+    Bвава-->D;
     C-->D;
 ```
