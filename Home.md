@@ -17,6 +17,8 @@ graph TD;
     create-->redirect;
 redirect-->estimate;
 ```
+- for created & saved & archived segments
+
 - edit
 ```mermaid 
 graph TD;
@@ -31,7 +33,6 @@ invalid[size < 400]-->edit;
 invalid[size < 400]-->save;
 invalid[size < 400]-->delete;
 ```
-- for created & saved segments
 - save
 ```mermaid 
 graph TD;
@@ -75,7 +76,7 @@ getS[get ssps]-->delete
 getS[get ssps]-->archive
 ```
 
--edit
+- edit
 ```mermaid 
 graph TD;
 confirmation-->yes
@@ -87,7 +88,7 @@ estimate-->delete
 estimate-->cancel
 ```
 
--archive
+- archive
 ```mermaid 
 graph TD;
 confirmation-->yes
@@ -96,7 +97,7 @@ yes-->archive
 archive-->redirect
 ```
 
--delete
+- delete
 ```mermaid 
 graph TD;
 confirmation-->yes
