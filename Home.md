@@ -11,8 +11,16 @@ This wiki provides documentation and information about our project. Whether you'
 - [Contributing](Contributing)
 - [API Documentation](API-Documentation)
 
+- create
 ```mermaid 
 graph TD;
     create-->created;
-created-->edit;
+created-->estimate;
+```
+- edit
+```mermaid 
+graph TD;
+    estimate-->size > 0;
+estimate-->edit;
+estimate-->edit;
 ```
