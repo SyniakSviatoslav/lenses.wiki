@@ -13,6 +13,6 @@ This wiki provides documentation and information about our project. Whether you'
 
 ```mermaid 
 graph TD;
-    Targeting page-->Create;
-Create-->segment created;
+    Targetingpage-->Create;
+Create-->segment;
 ```
