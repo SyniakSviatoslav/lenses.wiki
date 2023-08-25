@@ -14,8 +14,8 @@ This wiki provides documentation and information about our project. Whether you'
 - create
 ```mermaid 
 graph TD;
-    create-->created;
-created-->estimate;
+    create-->redirect;
+redirect-->estimate;
 ```
 - edit
 ```mermaid 
@@ -53,5 +53,15 @@ save-->saved
 saved-->activate
 activate-->send[send to ssps]
 send[send to ssps]-->redirect
+no-->edit
+```
+
+- delete
+```mermaid 
+graph TD;
+delete-->confirmation
+confirmation-->yes
+confirmation-->no
+yes-->delete
 no-->edit
 ```
