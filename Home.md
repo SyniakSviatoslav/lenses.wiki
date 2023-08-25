@@ -21,6 +21,6 @@ created-->estimate;
 ```mermaid 
 graph TD;
     estimate-->valid[size > 400];
-estimate-->edit;
+estimate-->invalid[size < 400];
 estimate-->edit;
 ```
