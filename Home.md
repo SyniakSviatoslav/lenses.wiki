@@ -1,4 +1,7 @@
- credentials[enter credentials]-->login
+ - create
+```mermaid 
+graph TD;
+      credentials[enter credentials]-->login
     login-->isvalid[correct credentials]
     isvalid[correct credentials]-->authsent[authourization code is sent to email]
     login-->isinvalid[wrong credentials]
@@ -10,3 +13,4 @@
     isinvalidcode[invalid authourization code]-->authcode[enter authorization code]
     isinvalidcode[invalid authourization code]-->credentials[enter credentials]
     isvalidcode[valid authourization code]-->login2[2fa login]
+```
